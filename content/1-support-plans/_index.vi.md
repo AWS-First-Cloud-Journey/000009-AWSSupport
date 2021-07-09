@@ -11,6 +11,7 @@ pre = "<b>1. </b>"
 AWS Support được chia làm 4 gói hỗ trợ với mục tiêu và quyền lợi khác nhau để phù hợp với từng mục đích và nhu cầu của người dùng.
 
 **Nội dung:**
+- [Tổng quan](#tổng-quan)
 - [1.1 Gói Basic](#11-gói-basic)
 - [1.2 Gói Developer](#12-gói-developer)
 - [1.3 Gói Business](#13-gói-business)
@@ -47,6 +48,6 @@ Khi nâng lên gói hỗ trợ Business, bạn sẽ có thêm các hỗ trợ sa
 Thêm vào đó, với khách hàng sử dụng gói Enterprise sẽ có thêm các đặc quyền về tính năng như sau:
 - **Chỉ dẫn về kiến trúc phần mềm** - Đưa ra lời khuyên về các tình huống và cách phối hợp các dịch vụ AWS để giải quyết một vấn đề nhất định về ứng dụng hoặc tải trọng công việc.
 - **Quản lý sự kiện hạ tầng** - đội ngũ AWS Support sẽ thực hiện các phân tích chuyên sâu để giúp bạn hiểu rõ hơn về use-case của bạn. Sau khi phân tích, AWS Support sẽ cung cấp hướng dẫn về cách điều chỉnh quy mô cũng như kiến trúc phù hợp cho một sự kiện cụ thể.
-- **Technical Account Manager** - Nhận được sự hỗ trợ thường trực từ Technical Accoutn Manager (TAM) để giải quyết các vấn đề liên quan đến các tình huống và ứng dụng của bạn.
+- **Technical Account Manager** - Nhận được sự hỗ trợ thường trực từ Technical Account Manager (TAM) để giải quyết các vấn đề liên quan đến các tình huống và ứng dụng của bạn.
 - **Các yêu cầu hỗ trợ được ưu tiên và săn sóc chu đáo**
 - Hỗ trợ **đánh giá Quản lý Doanh nghiệp**.
