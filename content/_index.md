@@ -1,22 +1,25 @@
 +++
 title = "AWS Support"
-date = 2021
+date = 2022
 weight = 1
 chapter = false
 +++
 
-# Yêu cầu Hỗ trợ với AWS Support
+# Request Support with AWS Support
 
-#### Tổng quan
+#### Overview
 
-Trong bài thực hành này, bạn sẽ được giới thiệu về dịch vụ **AWS Support**, các gói hỗ trợ (*support plan*) của AWS Support, cách truy cập và tạo yêu cầu hỗ trợ trên AWS Support
+In this lab, you will be introduced to the **AWS Support** service, the *support plans* of AWS Support, and how to access and create a support request on AWS Support
 
 #### AWS Support
-**AWS Support** cung cấp theo các gói hỗ trợ (*support plan*) khác nhau nhằm cung cấp các công cụ truy cập cũng như mức độ chuyên sâu nhằm hỗ trợ cho việc vận hành và sự thành công của giải pháp trên nền tảng AWS. Tất cả các gói hỗ trợ đều cho phép bạn truy cập 24/7 vào dịch vụ chăm sóc khách hàng, các tài liệu của AWS, tài liệu kỹ thuật và diễn đàn hỗ trợ.  
+**AWS Support** is available in various support plans (*support plan*) that provide access tools as well as the level of expertise to support the operation and success of the solution. AWS platform. All support plans give you 24/7 access to customer care, AWS documentation, technical documentation, and support forums.
 
-Tùy thuộc vào các yêu cầu hỗ trợ về kỹ thuật và nguồn nhân lực cần thiết để xây dựng môi trường AWS của bạn, bạn cần lựa chọn gói hỗ trợ phù hợp với nhu cầu về giải pháp AWS hiện tại của bạn.
+Depending on the technical support requirements and the human resources needed to build your AWS environment, you need to select a support plan that fits your current AWS solution needs.
 
-#### Nội dung
-1. [Các gói hỗ trợ của AWS](1-support-plans/)
-2. [Truy cập AWS Support](2-access-support/)
-3. [Quản lý Yêu cầu Hỗ trợ](3-manage-cases/)
+
+![Support Center](../images/serviceicon.png?featherlight=false&width=10pc)
+
+#### Content
+1. [AWS Support Plans](1-support-plans/)
+2. [Access AWS Support](2-access-support/)
+3. [Manage Support Requests](3-manage-cases/)

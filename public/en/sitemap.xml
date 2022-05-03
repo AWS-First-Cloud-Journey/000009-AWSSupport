@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
     <loc>/</loc>
-    <lastmod>1970-01-01T07:33:41+07:00</lastmod>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
@@ -15,11 +14,9 @@
                 hreflang="en"
                 href="/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/1-support-plans/</loc>
-    <lastmod>1970-01-01T07:33:40+07:00</lastmod>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
@@ -30,11 +27,35 @@
                 hreflang="en"
                 href="/1-support-plans/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
+    <loc>/3-manage-cases/3.1-create-request/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="/vi/3-manage-cases/3.1-create-request/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/3-manage-cases/3.1-create-request/"
+                />
+  </url><url>
+    <loc>/2-access-support/2.1-support-types/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="/vi/2-access-support/2.1-support-types/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/2-access-support/2.1-support-types/"
+                />
+  </url><url>
     <loc>/2-access-support/</loc>
-    <lastmod>1970-01-01T07:33:40+07:00</lastmod>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
@@ -45,9 +66,33 @@
                 hreflang="en"
                 href="/2-access-support/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
+    <loc>/2-access-support/2.2-change-support-package/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="/vi/2-access-support/2.2-change-support-package/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/2-access-support/2.2-change-support-package/"
+                />
+  </url><url>
+    <loc>/3-manage-cases/3.2-select-severity/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="/vi/3-manage-cases/3.2-select-severity/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/3-manage-cases/3.2-select-severity/"
+                />
+  </url><url>
     <loc>/3-manage-cases/</loc>
     <lastmod>1970-01-01T07:33:41+07:00</lastmod>
     <xhtml:link
@@ -60,9 +105,7 @@
                 hreflang="en"
                 href="/3-manage-cases/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/categories/</loc>
     <xhtml:link
                 rel="alternate"
@@ -74,9 +117,7 @@
                 hreflang="en"
                 href="/categories/"
                 />
-  </url>
-  
-  <url>
+  </url><url>
     <loc>/tags/</loc>
     <xhtml:link
                 rel="alternate"
@@ -89,5 +130,4 @@
                 href="/tags/"
                 />
   </url>
-  
 </urlset>

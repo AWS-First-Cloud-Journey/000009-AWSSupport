@@ -1,6 +1,6 @@
 +++
 title = "Các gói hỗ trợ của AWS"
-date = 2020
+date = 2022
 weight = 1
 chapter = false
 pre = "<b>1. </b>"
@@ -11,7 +11,6 @@ pre = "<b>1. </b>"
 AWS Support được chia làm 4 gói hỗ trợ với mục tiêu và quyền lợi khác nhau để phù hợp với từng mục đích và nhu cầu của người dùng.
 
 **Nội dung:**
-- [Tổng quan](#tổng-quan)
 - [1.1 Gói Basic](#11-gói-basic)
 - [1.2 Gói Developer](#12-gói-developer)
 - [1.3 Gói Business](#13-gói-business)

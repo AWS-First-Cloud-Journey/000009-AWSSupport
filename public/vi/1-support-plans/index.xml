@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Các gói hỗ trợ của AWS on Triển Khai Ứng dụng ShareNote trên Máy ảo Windows/Ubuntu</title>
+    <title>Các gói hỗ trợ của AWS on Các gói support trên AWS</title>
     <link>/vi/1-support-plans/</link>
-    <description>Recent content in Các gói hỗ trợ của AWS on Triển Khai Ứng dụng ShareNote trên Máy ảo Windows/Ubuntu</description>
+    <description>Recent content in Các gói hỗ trợ của AWS on Các gói support trên AWS</description>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Thu, 01 Jan 1970 07:33:40 +0700</lastBuildDate>
-    
-	<atom:link href="/vi/1-support-plans/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Thu, 01 Jan 1970 07:33:42 +0700</lastBuildDate><atom:link href="/vi/1-support-plans/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
