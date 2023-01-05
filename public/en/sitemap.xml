@@ -28,19 +28,6 @@
                 href="/1-support-plans/"
                 />
   </url><url>
-    <loc>/3-manage-cases/3.1-create-request/</loc>
-    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="/vi/3-manage-cases/3.1-create-request/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="/3-manage-cases/3.1-create-request/"
-                />
-  </url><url>
     <loc>/2-access-support/2.1-support-types/</loc>
     <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
@@ -52,6 +39,19 @@
                 rel="alternate"
                 hreflang="en"
                 href="/2-access-support/2.1-support-types/"
+                />
+  </url><url>
+    <loc>/3-manage-cases/3.1-create-request/</loc>
+    <lastmod>1970-01-01T07:33:41+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="/vi/3-manage-cases/3.1-create-request/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="/3-manage-cases/3.1-create-request/"
                 />
   </url><url>
     <loc>/2-access-support/</loc>

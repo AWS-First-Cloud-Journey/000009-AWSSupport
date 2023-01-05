@@ -11,5 +11,5 @@ In this step, we'll go through the initialization of the support request and lea
 
 **Content:**
 
-- [3.1. Initiate a Support Request](./3.1-create-request/)
+- [3.1. Create a Support Request](./3.1-create-request/)
 - [3.2. Select severity (*Severity*) when sending request](./3.2-select-severity/)
