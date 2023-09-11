@@ -6,31 +6,41 @@ chapter = false
 pre = "<b>2.2 </b>"
 +++
 
+
 #### Thay đổi gói hỗ trợ
 
-1. Truy cập vào giao diện **AWS Console**
+1. Mở **AWS Console**
 
-- Tìm và chọn **AWS Support**
+   - Truy cập vào giao diện **AWS Console**.
 
-![AWS Support](/images/1/0001.png?featherlight=false&width=90pc)
+   - Tìm và chọn **AWS Support**.
 
-2. Bạn sẽ chọn **Change** đối với **Support plan**
+   ![AWS Support](/images/1/0001.png?featherlight=false&width=90pc)
 
-![AWS Support](/images/1/0002.png?featherlight=false&width=90pc)
+2. Thực hiện thay đổi gói hỗ trợ
 
-3. Bạn chuyển từ gói **Basic** sang **Developer**
+   - Trong trang **AWS Support**, chọn **Change** đối với mục **Support plan**.
 
-![AWS Support](/images/1/0003.png?featherlight=false&width=90pc)
+   ![AWS Support](/images/1/0002.png?featherlight=false&width=90pc)
 
-4. Chọn **Accept and agree**
+3. Chọn gói hỗ trợ mới
 
-![AWS Support](/images/1/0004.png?featherlight=false&width=90pc)
+   - Chuyển từ gói **Basic** sang gói **Developer**.
 
-5. Bạn đơi sau 15 phút sẽ đổi sang gói.
+   ![AWS Support](/images/1/0003.png?featherlight=false&width=90pc)
 
-![AWS Support](/images/1/0005.png?featherlight=false&width=90pc)
+4. Xác nhận và đồng ý
 
+   - Chọn **Accept and agree** để xác nhận thay đổi.
 
-{{% notice note %}}
-Nếu bạn đang sử dụng gói hỗ trợ Enterprise, hãy sử dụng liên kết trong trang **Change support plan** để liên lạc với AWS Support.
-{{% /notice %}}
+   ![AWS Support](/images/1/0004.png?featherlight=false&width=90pc)
+
+5. Đợi quá trình hoàn tất
+
+   - Sau khoảng 15 phút, gói hỗ trợ sẽ được thay đổi thành gói mới.
+
+   ![AWS Support](/images/1/0005.png?featherlight=false&width=90pc)
+
+::: tip
+Nếu bạn đang sử dụng gói hỗ trợ Enterprise, vui lòng sử dụng liên kết được cung cấp trong trang **Change support plan** để liên hệ với AWS Support.
+:::

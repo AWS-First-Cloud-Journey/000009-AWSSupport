@@ -8,7 +8,7 @@ pre = "<b>2. </b>"
 
 #### Tổng quan
 
-Trong phần này, bạn sẽ thực tìm hiểu về các loại Yêu cầu hỗ trợ (*support case*) và quy trình thay đổi gói hỗ trợ.
+Trong phần này, chúng ta sẽ tìm hiểu về các loại Yêu cầu hỗ trợ (*support case*) và quy trình thay đổi gói hỗ trợ.
 
 **Nội dung:**
 - [2.1. Các loại Yêu cầu Hỗ trợ](./2.1-support-types/)

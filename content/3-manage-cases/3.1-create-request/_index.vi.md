@@ -6,6 +6,7 @@ chapter = false
 pre = "<b>3.1 </b>"
 +++
 
+
 #### Khởi tạo Yêu cầu Hỗ trợ
 
 - Lựa chọn loại hỗ trợ bạn cần:
@@ -13,20 +14,18 @@ pre = "<b>3.1 </b>"
     - **Service limit increase** (Nâng hạn mức dịch vụ)
     - **Technical support** (Hỗ trợ Kỹ thuật)
 
-
 Trong quá trình khởi tạo tài khoản AWS, ở bước xác thực thông tin số điện thoại liên lạc, đôi khi sẽ xảy ra tình trạng không nhận được tin nhắn SMS hoặc cuộc gọi từ phía AWS. Trong trường hợp đó, hãy làm theo các bước sau để hoàn thành việc xác nhận thông tin tài khoản:
 
-#### Kiểm tra các thông tin
+## Kiểm tra các thông tin
 
 Đầu tiên, hãy kiểm tra lại các thông tin tài khoản của bạn và đảm bảo chúng đã được nhập chính xác:
 - Bạn đã nhập thông tin số điện thoại và chọn mã vùng quốc tế chính xác để nhận cuộc gọi.
 - Nếu bạn sử dụng điện thoại di động, kiểm tra điện thoại của bạn để chắc chắn bạn vẫn đang trong vòng phủ sóng để nhận  cuộc gọi.
 - Thông tin về phương thức thanh toán đã được nhập chính xác.
-{{% notice info %}}
-Hãy chắc chắn rằng số điện thoại mà bạn cung cấp trong tài khoản AWS của bạn có thể liên lạc được.
-{{% /notice %}}
 
-#### Tạo case hỗ trợ với AWS Support
+> Hãy chắc chắn rằng số điện thoại mà bạn cung cấp trong tài khoản AWS của bạn có thể liên lạc được.
+
+## Tạo case hỗ trợ với AWS Support
 
 Sau khi kiểm tra thông tin chính xác nhưng vẫn chưa nhận được cuộc gọi xác thực, AWS Support sẽ hỗ trợ bạn kích hoạt tài khoản một cách thủ công.
 
@@ -54,9 +53,9 @@ Sau khi kiểm tra thông tin chính xác nhưng vẫn chưa nhận được cu�
 4. Chọn **Submit**.
 
 ![AWS Support](/images/4/0006.png?featherlight=false&width=90pc)
+
 5. Đội ngũ AWS Support sẽ liên lạc và hỗ trợ kích hoạt tài khoản của bạn.
 
 ![AWS Support](/images/4/0007.png?featherlight=false&width=90pc)
-{{% notice note %}}
-Bạn có thể tạo yêu cầu hỗ trợ với AWS Support ngay cả khi tài khoản của bạn chưa được kích hoạt.
-{{% /notice %}}
+
+> Bạn có thể tạo yêu cầu hỗ trợ với AWS Support ngay cả khi tài khoản của bạn chưa được kích hoạt.

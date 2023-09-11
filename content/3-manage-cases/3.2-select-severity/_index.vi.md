@@ -7,18 +7,15 @@ pre = "<b>3.2 </b>"
 +++
 
 #### Lựa chọn mức độ nghiêm trọng (*Severity*) khi gửi yêu cầu
-AWS khuyến cáo người dùng lựa chọn mức độ nghiêm trọng phù hợp với độ ảnh hưởng của tình huống mà bạn gặp phải. Sau đây là bảng xác định mức độ nghiêm trọng của vấn đề:
 
-|                  Mức độ nghiêm trọng                 | Thời gian phản hồi lần đầu |                               Mô tả và gói hỗ trợ áp dụng                          |
-|:----------------------------------------------------:|:--------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| Hướng dẫn Thông thường (*General Guidance*)          | 24 giờ                     | Bạn có câu hỏi liên quan đến việc phát triển hoặc yêu cầu về tính năng mới (Gói hỗ trợ Developer*, Business và Enterprise)                                              |
-| Ảnh hưởng đến hệ thống (*System impaired*)                              | 12 giờ                     | Chức năng không cấp thiết của ứng dụng gặp sự cố hoặc bạn có câu hỏi cấp thiết liên quan đến việc phát triển (Gói hỗ trợ Developer*, Business và Enterprise) |
-| Ảnh hưởng đến hệ thống Production (*Production system impaired*)  | 4 giờ                      | Chức năng quan trọng của ứng dụng bị hư hại hoặc xuống cấp (Gói hỗ trợ Business và Enterprise)                                                                          |
-| Hệ thống Production ngưng hoạt động  (*Production system down*)                | 1 giờ                      | Doanh nghiệp của bạn bị ảnh hưởng nghiêm trọng. Chức năng quan trọng của ứng dụng không thể truy cập. (Gói hỗ trợ Business và Enterprise)                                        |
-| Hệ thống quan trọng của doanh nghiệp ngưng hoạt động (*Business-critical system down*) | 15 phút                    | Doanh nghiệp của bạn trong tình trạng nguy hiểm. Các chức năng cấp thiết của ứng dụng không thể truy cập (Gói hỗ trợ Enterprise)                                        |
+AWS khuyến cáo người dùng lựa chọn mức độ nghiêm trọng phù hợp với độ ảnh hưởng của tình huống mà bạn gặp phải. Dưới đây là bảng xác định mức độ nghiêm trọng của vấn đề:
 
+|Mức độ nghiêm trọng                  | Thời gian phản hồi lần đầu | Mô tả và gói hỗ trợ áp dụng |
+|:----------------------------------:|:------------------------:|:-------------------------:|
+| Hướng dẫn Thông thường              | 24 giờ                   | Bạn có câu hỏi về phát triển hoặc yêu cầu tính năng mới (Gói hỗ trợ Developer, Business và Enterprise) |
+| Ảnh hưởng đến hệ thống             | 12 giờ                   | Chức năng không cấp thiết của ứng dụng gặp sự cố hoặc câu hỏi cấp thiết về phát triển (Gói hỗ trợ Developer, Business và Enterprise) |
+| Ảnh hưởng đến hệ thống Production  | 4 giờ                    | Chức năng quan trọng của ứng dụng bị hư hại hoặc xuống cấp (Gói hỗ trợ Business và Enterprise) |
+| Hệ thống Production ngưng hoạt động | 1 giờ                    | Doanh nghiệp của bạn bị ảnh hưởng nghiêm trọng. Chức năng quan trọng của ứng dụng không truy cập được (Gói hỗ trợ Business và Enterprise) |
+| Hệ thống quan trọng ngưng hoạt động | 15 phút                  | Doanh nghiệp của bạn gặp nguy cơ. Các chức năng quan trọng của ứng dụng không truy cập được (Gói hỗ trợ Enterprise) |
 
-
-{{% notice tip %}}
-Đối với Gói hỗ trợ Developer, thời gian phản hồi được tính theo giờ hành chính. Giờ hành chính được tính từ 8 giờ sáng tới 6 giờ tối tại quốc gia sở tại của khách hàng, trừ ngày nghỉ lễ và cuối tuần. Thông tin chi tiết được thể hiện ở mục **Contact Information** trong trang [My Account](https://console.aws.amazon.com/billing/home#/account) tại **AWS Management Console**. 
-{{% /notice %}}
+> **Ghi chú:** Đối với Gói hỗ trợ Developer, thời gian phản hồi được tính theo giờ hành chính. Giờ hành chính được tính từ 8 giờ sáng đến 6 giờ tối theo múi giờ quốc gia của khách hàng, trừ ngày nghỉ lễ và cuối tuần. Chi tiết có thể tham khảo mục **Contact Information** trong trang [My Account](https://console.aws.amazon.com/billing/home#/account) trên **AWS Management Console**.

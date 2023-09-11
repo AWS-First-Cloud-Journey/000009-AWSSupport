@@ -7,9 +7,10 @@ pre = "<b>3. </b>"
 +++
 
 #### Overview
-In this step, we'll go through the initialization of the support request and learn how to actually choose the right severity for the situation we're in.
+
+In this step, we will walk you through the process of initializing a support request and understanding how to appropriately select the severity level based on the situation.
 
 **Content:**
 
 - [3.1. Create a Support Request](./3.1-create-request/)
-- [3.2. Select severity (*Severity*) when sending request](./3.2-select-severity/)
+- [3.2. Select Severity (*Severity*) when Submitting a Request](./3.2-select-severity/)
