@@ -6,39 +6,42 @@ chapter = false
 pre = "<b>3.1 </b>"
 +++
 
-
 #### Khởi tạo Yêu cầu Hỗ trợ
 
-- Lựa chọn loại hỗ trợ bạn cần:
-    - **Account and billing support** (Hỗ trợ Tài Khoản và Thanh toán)
-    - **Service limit increase** (Nâng hạn mức dịch vụ)
-    - **Technical support** (Hỗ trợ Kỹ thuật)
+AWS Support cung cấp ba loại yêu cầu hỗ trợ chính:
 
-Trong quá trình khởi tạo tài khoản AWS, ở bước xác thực thông tin số điện thoại liên lạc, đôi khi sẽ xảy ra tình trạng không nhận được tin nhắn SMS hoặc cuộc gọi từ phía AWS. Trong trường hợp đó, hãy làm theo các bước sau để hoàn thành việc xác nhận thông tin tài khoản:
+- **Hỗ trợ Tài khoản và Thanh toán** (*Account and Billing Support*)
+- **Hỗ trợ nâng hạn mức dịch vụ** (*Service Limit Increase*)
+- **Hỗ trợ Kỹ thuật** (*Technical Support*)
 
-## Kiểm tra các thông tin
+#### Xử lý vấn đề xác thực tài khoản AWS
 
-Đầu tiên, hãy kiểm tra lại các thông tin tài khoản của bạn và đảm bảo chúng đã được nhập chính xác:
-- Bạn đã nhập thông tin số điện thoại và chọn mã vùng quốc tế chính xác để nhận cuộc gọi.
-- Nếu bạn sử dụng điện thoại di động, kiểm tra điện thoại của bạn để chắc chắn bạn vẫn đang trong vòng phủ sóng để nhận  cuộc gọi.
-- Thông tin về phương thức thanh toán đã được nhập chính xác.
+Trong quá trình khởi tạo tài khoản AWS, đôi khi bạn có thể không nhận được tin nhắn SMS hoặc cuộc gọi xác thực từ AWS. Dưới đây là các bước để giải quyết vấn đề này:
 
-> Hãy chắc chắn rằng số điện thoại mà bạn cung cấp trong tài khoản AWS của bạn có thể liên lạc được.
+#### Kiểm tra thông tin tài khoản
 
-## Tạo case hỗ trợ với AWS Support
+Trước tiên, hãy xác minh các thông tin sau:
 
-Sau khi kiểm tra thông tin chính xác nhưng vẫn chưa nhận được cuộc gọi xác thực, AWS Support sẽ hỗ trợ bạn kích hoạt tài khoản một cách thủ công.
+- Số điện thoại và mã vùng quốc tế đã được nhập chính xác
+- Điện thoại di động của bạn đang trong vùng phủ sóng để nhận cuộc gọi
+- Thông tin phương thức thanh toán đã được nhập đúng
 
-1. Truy cập vào [AWS Support console](https://aws.amazon.com/support/), chọn **Create case**.
+**ℹ️ Information**: Đảm bảo số điện thoại bạn cung cấp trong tài khoản AWS có thể liên lạc được và đang hoạt động.
+
+#### Tạo yêu cầu hỗ trợ với AWS Support
+
+Nếu bạn vẫn không nhận được cuộc gọi xác thực sau khi kiểm tra thông tin, AWS Support có thể hỗ trợ kích hoạt tài khoản của bạn thủ công:
+
+1. Truy cập [AWS Support Center Console](https://aws.amazon.com/support/), chọn **Create case**.
 
 ![AWS Support](/images/4/0001.png?featherlight=false&width=90pc)
 
-2. Chọn **Account and billing support** và nhập các thông tin hỗ trợ:
-   - Type: chọn **Account**.
-   - Category: chọn **Activation**.
-   - Subject: viết ngắn gọn tình trạng gặp phải của bạn (VD: **Did not receive call for verification**)
-   - Description: Cung cấp chi tiết tình trạng gặp phải và thông tin về thời gian bạn cần hỗ trợ kích hoạt tài khoản.
-   - Attachments: Đính kèm hình ảnh mô tả bước xác thực đang vướng phải.
+2. Chọn **Account and billing support** và điền thông tin sau:
+   - **Type**: Chọn **Account**
+   - **Category**: Chọn **Activation**
+   - **Subject**: Mô tả ngắn gọn vấn đề (Ví dụ: **Không nhận được cuộc gọi xác thực**)
+   - **Description**: Cung cấp chi tiết về vấn đề và thời gian bạn cần hỗ trợ kích hoạt tài khoản
+   - **Attachments**: Đính kèm ảnh chụp màn hình hiển thị bước xác thực đang gặp vấn đề
 
 ![AWS Support](/images/4/0002.png?featherlight=false&width=90pc)
 
@@ -46,16 +49,22 @@ Sau khi kiểm tra thông tin chính xác nhưng vẫn chưa nhận được cu�
 
 ![AWS Support](/images/4/0004.png?featherlight=false&width=90pc)
 
-3. Ở mục **Contact options**, chọn **Chat** ở **Contact methods**.
+3. Trong phần **Contact options**, chọn **Chat** tại mục **Contact methods**.
 
 ![AWS Support](/images/4/0005.png?featherlight=false&width=90pc)
 
-4. Chọn **Submit**.
+4. Chọn **Submit** để gửi yêu cầu hỗ trợ.
 
 ![AWS Support](/images/4/0006.png?featherlight=false&width=90pc)
 
-5. Đội ngũ AWS Support sẽ liên lạc và hỗ trợ kích hoạt tài khoản của bạn.
+5. Đội ngũ AWS Support sẽ liên hệ và hỗ trợ kích hoạt tài khoản của bạn.
 
 ![AWS Support](/images/4/0007.png?featherlight=false&width=90pc)
 
-> Bạn có thể tạo yêu cầu hỗ trợ với AWS Support ngay cả khi tài khoản của bạn chưa được kích hoạt.
+**💡 Pro Tip**: Bạn có thể tạo yêu cầu hỗ trợ với AWS Support ngay cả khi tài khoản của bạn chưa được kích hoạt hoàn toàn.
+
+**⚠️ Warning**: Đảm bảo cung cấp đầy đủ thông tin trong yêu cầu hỗ trợ để tránh việc phải bổ sung thông tin sau đó, giúp quá trình xử lý nhanh chóng hơn.
+
+**🔒 Security Note**: Không bao giờ chia sẻ thông tin nhạy cảm như mật khẩu hoặc khóa truy cập AWS trong yêu cầu hỗ trợ của bạn.
+
+**⏱️ Response Time**: Đối với các vấn đề xác thực tài khoản, AWS Support thường phản hồi trong vòng 24 giờ, nhưng thời gian có thể khác nhau tùy thuộc vào khối lượng yêu cầu.
