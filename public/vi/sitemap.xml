@@ -2,132 +2,132 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/vi/</loc>
-    <lastmod>1970-01-01T00:33:42+00:00</lastmod>
+    <loc>//localhost:1313/vi/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/"
+                href="//localhost:1313/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/"
+                href="//localhost:1313/vi/"
                 />
   </url><url>
-    <loc>/vi/1-support-plans/</loc>
-    <lastmod>1970-01-01T00:33:42+00:00</lastmod>
+    <loc>//localhost:1313/vi/1-support-plans/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/1-support-plans/"
+                href="//localhost:1313/1-support-plans/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/1-support-plans/"
+                href="//localhost:1313/vi/1-support-plans/"
                 />
   </url><url>
-    <loc>/vi/2-access-support/2.1-support-types/</loc>
-    <lastmod>1970-01-01T00:33:42+00:00</lastmod>
+    <loc>//localhost:1313/vi/2-access-support/2.1-support-types/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/2-access-support/2.1-support-types/"
+                href="//localhost:1313/2-access-support/2.1-support-types/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/2-access-support/2.1-support-types/"
+                href="//localhost:1313/vi/2-access-support/2.1-support-types/"
                 />
   </url><url>
-    <loc>/vi/3-manage-cases/3.1-create-request/</loc>
-    <lastmod>1970-01-01T00:33:41+00:00</lastmod>
+    <loc>//localhost:1313/vi/3-manage-cases/3.1-create-request/</loc>
+    <lastmod>1970-01-01T07:33:41+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/3-manage-cases/3.1-create-request/"
+                href="//localhost:1313/3-manage-cases/3.1-create-request/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/3-manage-cases/3.1-create-request/"
+                href="//localhost:1313/vi/3-manage-cases/3.1-create-request/"
                 />
   </url><url>
-    <loc>/vi/3-manage-cases/3.2-select-severity/</loc>
-    <lastmod>1970-01-01T00:33:42+00:00</lastmod>
+    <loc>//localhost:1313/vi/3-manage-cases/3.2-select-severity/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/3-manage-cases/3.2-select-severity/"
+                href="//localhost:1313/3-manage-cases/3.2-select-severity/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/3-manage-cases/3.2-select-severity/"
+                href="//localhost:1313/vi/3-manage-cases/3.2-select-severity/"
                 />
   </url><url>
-    <loc>/vi/2-access-support/2.2-change-support-package/</loc>
-    <lastmod>1970-01-01T00:33:42+00:00</lastmod>
+    <loc>//localhost:1313/vi/2-access-support/2.2-change-support-package/</loc>
+    <lastmod>1970-01-01T07:33:42+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/2-access-support/2.2-change-support-package/"
+                href="//localhost:1313/2-access-support/2.2-change-support-package/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/2-access-support/2.2-change-support-package/"
+                href="//localhost:1313/vi/2-access-support/2.2-change-support-package/"
                 />
   </url><url>
-    <loc>/vi/2-access-support/</loc>
-    <lastmod>1970-01-01T00:33:40+00:00</lastmod>
+    <loc>//localhost:1313/vi/2-access-support/</loc>
+    <lastmod>1970-01-01T07:33:40+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/2-access-support/"
+                href="//localhost:1313/2-access-support/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/2-access-support/"
+                href="//localhost:1313/vi/2-access-support/"
                 />
   </url><url>
-    <loc>/vi/3-manage-cases/</loc>
-    <lastmod>1970-01-01T00:33:41+00:00</lastmod>
+    <loc>//localhost:1313/vi/3-manage-cases/</loc>
+    <lastmod>1970-01-01T07:33:41+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/3-manage-cases/"
+                href="//localhost:1313/3-manage-cases/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/3-manage-cases/"
+                href="//localhost:1313/vi/3-manage-cases/"
                 />
   </url><url>
-    <loc>/vi/categories/</loc>
+    <loc>//localhost:1313/vi/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/categories/"
+                href="//localhost:1313/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/categories/"
+                href="//localhost:1313/vi/categories/"
                 />
   </url><url>
-    <loc>/vi/tags/</loc>
+    <loc>//localhost:1313/vi/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="/tags/"
+                href="//localhost:1313/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="/vi/tags/"
+                href="//localhost:1313/vi/tags/"
                 />
   </url>
 </urlset>

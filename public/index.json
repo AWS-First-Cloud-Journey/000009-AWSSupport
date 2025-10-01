@@ -1,69 +1,69 @@
 [
 {
-	"uri": "/",
+	"uri": "//localhost:1313/",
 	"title": "AWS Support",
 	"tags": [],
 	"description": "",
 	"content": "Request Support with AWS Support Overview In this lab, you will be introduced to the AWS Support service, the support plans of AWS Support, and learn how to access and create a support request on AWS Support.\nAWS Support AWS Support is available in various support plans (support plan) that provide access to tools and varying levels of expertise to support the operation and success of solutions built on the AWS platform. All support plans grant you 24/7 access to customer care, AWS documentation, technical documentation, and support forums.\nDepending on your technical support requirements and the resources needed to develop your AWS environment, you should choose a support plan that aligns with your current AWS solution needs.\nContent AWS Support Plans\nInformation about different support plans offered by AWS Support. Access AWS Support\nInstructions on how to access AWS Support. Manage Support Requests\nDetails on effectively managing your support requests. "
 },
 {
-	"uri": "/1-support-plans/",
+	"uri": "//localhost:1313/1-support-plans/",
 	"title": "AWS Support Packages",
 	"tags": [],
 	"description": "",
 	"content": "AWS Support Packages Overview AWS Support offers four distinct support packages, each tailored to different user needs and objectives.\nTable of Contents AWS Support Packages Overview Table of Contents 1.1 Basic Package 1.2 Developer Package 1.3 Business Package 1.4 Enterprise Package Note: The support packages are organized in ascending order: Basic, Developer, Business, and Enterprise. Higher-tier plans include services from lower-tier plans.\n1.1 Basic Package The Basic Package provides fundamental support for account and billing inquiries, as well as requests to raise account limits.\nBasic Support includes 24/7 access to the following features for all AWS customers:\nOne-on-one live chat for account and billing questions. Support forum. Service health checks. Documentation, technical guides, and best practices. 1.2 Developer Package The Developer Package extends the supported features with:\nBest practice implementation guidelines. Building Block Architecture Support: Demonstrates the utilization and integration of AWS products, features, and services. Unlimited Support Requests: Available for support requests initiated by the root account (root user). 1.3 Business Package Upgrading to the Business support tier provides the following additional benefits:\nUse-Case Specific Guidance: Offers advice on selecting AWS products, features, and services that align with your specific needs. AWS Trusted Advisor: An automated AWS Support tool that assesses a customer\u0026rsquo;s usage environment, identifying cost-saving opportunities, reducing security risks, and enhancing system reliability and performance. Support via AWS Support API: Interact with the Support Center and Trusted Advisor using this API for request automation and AWS Trusted Advisor operations. Third-Party Software Support: Includes OS support and EC2 virtual machine configuration, as well as performance assistance for popular applications on the AWS platform. Support Extends to All IAM Users: Support is not limited to support requests generated solely by the root user. 1.4 Enterprise Package Customers on the Enterprise plan receive additional privileges for the following features:\nSoftware Architecture Guide: Offers guidance on utilizing AWS services to address specific application or workload challenges. Infrastructure Event Management: AWS Support performs comprehensive analytics to enhance understanding of your use-case. Post-analysis, guidance is provided on scaling and optimizing events. Technical Account Manager (TAM): Ongoing support from a dedicated TAM to address issues related to your scenarios and applications. Prioritized Support Requests: Requests are prioritized and receive special attention. Enterprise Management Review: Support includes an Enterprise Management review. "
 },
 {
-	"uri": "/2-access-support/2.1-support-types/",
+	"uri": "//localhost:1313/2-access-support/2.1-support-types/",
 	"title": "Types of Support Requests",
 	"tags": [],
 	"description": "",
 	"content": "Types of Support Requests In the AWS Management Console, you have the ability to initiate three different types of support requests with AWS Support:\nAccount and Billing Support: This type of support is available to all AWS users. It allows you to seek assistance regarding account-related and billing-related inquiries.\nService Limit Increase (Service limit increase): AWS provides support for requests to increase service limits, which is applicable to all users. For detailed information about default limits, refer to the AWS services limits documentation.\nTechnical Support (Technical support): This category involves seeking assistance from Technical Support for issues specifically related to third-party services or applications. Depending on your subscription package:\nIf you are using the Developer package, you can communicate your concerns either via email or through the Support Center website. If you have a Business or Enterprise plan, you have the option to communicate either over the phone or by sending messages online. ::: warning Users with the Basic support package will not have the ability to create technical support requests. :::\n"
 },
 {
-	"uri": "/3-manage-cases/3.1-create-request/",
+	"uri": "//localhost:1313/3-manage-cases/3.1-create-request/",
 	"title": "Create Support Request",
 	"tags": [],
 	"description": "",
 	"content": "Create a Support Request To request support for various types of assistance, follow these steps:\nSelect the Type of Support Account and billing support (For account-related and billing inquiries) Service limit increase (To request an increase in service limits) Technical support (For technical assistance) During the process of creating an AWS account, there might be instances where you do not receive SMS or calls from AWS during the contact phone number verification step. In such cases, follow these instructions to complete the account information verification:\nCheck Your Information Review Your Account Details: Ensure that you have correctly entered your account information, including your phone number and the appropriate international area code to receive calls. Mobile Phone Check: If you are using a mobile phone, ensure that you are within the range to receive calls. Payment Method Verification: Double-check that your payment method information has been accurately entered. :information_source: Make sure that the phone number you provide in your AWS account is reachable.\nCreate a Support Case with AWS Support If you have verified your information but still have not received the verification call, AWS Support can help you manually activate your account. Follow these steps:\nVisit the AWS Support console and click on Create case. Fill in the necessary support information under Account and billing support:\nType: Select Account. Category: Choose Activation. Subject: Briefly describe your situation (e.g., Did not receive call for verification). Description: Provide detailed information about the issue and the time you require support to activate your account. Attachments: Include an image illustrating the step of authentication you are encountering. Under Contact options, select Chat as your preferred Contact method. Click Submit. The AWS Support team will get in touch with you and assist in activating your account. :pencil: Note that you can initiate a support request with AWS Support even if your account is not yet activated.\n"
 },
 {
-	"uri": "/2-access-support/",
+	"uri": "//localhost:1313/2-access-support/",
 	"title": "Access AWS Support",
 	"tags": [],
 	"description": "",
 	"content": "Access AWS Support In this section, you\u0026rsquo;ll actually learn about the types of Support Requests (support case) and the process for changing support plans.\nContent:\n2.1. Types of Support Requests 2.2. Change support package "
 },
 {
-	"uri": "/2-access-support/2.2-change-support-package/",
+	"uri": "//localhost:1313/2-access-support/2.2-change-support-package/",
 	"title": "Change support package",
 	"tags": [],
 	"description": "",
 	"content": "Change Support Package Follow these steps to change your AWS Support package:\n1. Access the AWS Console Interface Go to the AWS Console by navigating to the appropriate URL. Find and select AWS Support. 2. Choose Change for Support Plan In the AWS Support section, locate the option to change your support plan. Click on the Change option. 3. Switch to Developer Package From the available support plans, select the Developer package. This will be a switch from the current Basic package to the Developer package. 4. Accept and Agree Review the details of the new support plan. Once satisfied, select the Accept and agree option to confirm the change. 5. Wait for Activation After confirming, please allow up to 15 minutes for the support package change to take effect. Note: If you are subscribed to an Enterprise support plan, you should use the link provided on the Change support plan page to directly contact AWS Support for assistance.\n"
 },
 {
-	"uri": "/3-manage-cases/3.2-select-severity/",
+	"uri": "//localhost:1313/3-manage-cases/3.2-select-severity/",
 	"title": "Select severity",
 	"tags": [],
 	"description": "",
 	"content": "Selecting Severity (Severity) When Creating a Support Request When creating a support request, it\u0026rsquo;s important to choose the appropriate severity based on the impact of your situation. AWS provides guidance on different severity levels and their corresponding response times, along with the types of issues they encompass:\nSeverity First Response Time Description and Applicable Support Packages General Guidance (General Guidance) 24 hours If you have a development-related question or need assistance with a new feature (Developer*, Business, and Enterprise Support Packs) Affected System (System Impaired) 12 hours When your app\u0026rsquo;s non-essential functionality is crashing, or you have urgent development-related inquiries (Developer*, Business, and Enterprise Support Packs) Affected Production System (Production System Impaired) 4 hours In case of critical damage or degradation to your app\u0026rsquo;s functionality (Business and Enterprise Support Plans) Production System Down (Production System Down) 1 hour If your business is severely affected and the app\u0026rsquo;s critical functionality is inaccessible (Business and Enterprise Support Packages) Business-Critical System Down* 15 minutes When your business is at risk and urgent application functions are inaccessible (Enterprise Support Plan) Tip: For the Developer Support Package, response time is calculated during business hours, which are from 8 a.m. to 6 p.m. in the customer\u0026rsquo;s local time zone, excluding weekends and public holidays. More information can be found in the Contact Information section on the [My Account] page within the AWS Management Console.\n"
 },
 {
-	"uri": "/3-manage-cases/",
+	"uri": "//localhost:1313/3-manage-cases/",
 	"title": "Manage Support Requests",
 	"tags": [],
 	"description": "",
 	"content": "Overview In this step, we will walk you through the process of initializing a support request and understanding how to appropriately select the severity level based on the situation.\nContent:\n3.1. Create a Support Request 3.2. Select Severity (Severity) when Submitting a Request "
 },
 {
-	"uri": "/categories/",
+	"uri": "//localhost:1313/categories/",
 	"title": "Categories",
 	"tags": [],
 	"description": "",
 	"content": ""
 },
 {
-	"uri": "/tags/",
+	"uri": "//localhost:1313/tags/",
 	"title": "Tags",
 	"tags": [],
 	"description": "",
