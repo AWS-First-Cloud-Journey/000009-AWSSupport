@@ -156,3 +156,8 @@ For questions about this workshop:
 
 **Part of the AWS First Cloud Journey Series**  
 Learn more at [cloudjourney.awsstudygroup.com](https://cloudjourney.awsstudygroup.com)
+
+### Update
+1. Replace all old images to new images.
+2. Change problem from Activation to Question About My Invoice.
+3. Make **change-support-package** to Optional.

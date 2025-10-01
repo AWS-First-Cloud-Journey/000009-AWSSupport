@@ -14,50 +14,47 @@ AWS Support cung cấp ba loại yêu cầu hỗ trợ chính:
 - **Hỗ trợ nâng hạn mức dịch vụ** (*Service Limit Increase*)
 - **Hỗ trợ Kỹ thuật** (*Technical Support*)
 
-#### Xử lý vấn đề xác thực tài khoản AWS
+#### Xử lý vấn đề hóa đơn vượt mức chi trả
 
-Trong quá trình khởi tạo tài khoản AWS, đôi khi bạn có thể không nhận được tin nhắn SMS hoặc cuộc gọi xác thực từ AWS. Dưới đây là các bước để giải quyết vấn đề này:
+Tình huống: Bạn kiểm tra hóa đơn đầu tháng thì phát hiện hóa đơn của bạn lên đến 100$ và bạn không có tiền trả. Sau đây là cách gửi yêu cầu hỗ trợ.
 
-#### Kiểm tra thông tin tài khoản
-
-Trước tiên, hãy xác minh các thông tin sau:
-
-- Số điện thoại và mã vùng quốc tế đã được nhập chính xác
-- Điện thoại di động của bạn đang trong vùng phủ sóng để nhận cuộc gọi
-- Thông tin phương thức thanh toán đã được nhập đúng
 
 **ℹ️ Information**: Đảm bảo số điện thoại bạn cung cấp trong tài khoản AWS có thể liên lạc được và đang hoạt động.
 
 #### Tạo yêu cầu hỗ trợ với AWS Support
 
-Nếu bạn vẫn không nhận được cuộc gọi xác thực sau khi kiểm tra thông tin, AWS Support có thể hỗ trợ kích hoạt tài khoản của bạn thủ công:
 
 1. Truy cập [AWS Support Center Console](https://aws.amazon.com/support/), chọn **Create case**.
 
 ![AWS Support](/images/4/0001.png?featherlight=false&width=90pc)
 
 2. Chọn **Account and billing support** và điền thông tin sau:
-   - **Type**: Chọn **Account**
-   - **Category**: Chọn **Activation**
-   - **Subject**: Mô tả ngắn gọn vấn đề (Ví dụ: **Không nhận được cuộc gọi xác thực**)
-   - **Description**: Cung cấp chi tiết về vấn đề và thời gian bạn cần hỗ trợ kích hoạt tài khoản
-   - **Attachments**: Đính kèm ảnh chụp màn hình hiển thị bước xác thực đang gặp vấn đề
-
-![AWS Support](/images/4/0002.png?featherlight=false&width=90pc)
+   - **Type**: Chọn **Invoice**
+   - **Category**: Chọn **Question About My Invoice**
+   - **Subject**: Mô tả ngắn gọn vấn đề (**Nội dung tập trung vào việc bạn không có khả năng chi trả cho hóa đơn.**)
+   - **Description**: Cung cấp chi tiết về hóa đơn của bạn, hiện tại bạn đang là sinh viên và không có khả năng chi trả.
+   - **Attach file**: Đính kèm hóa đơn của bạn. Tải xuống hóa đơn tại **Billing and Cost Management** -> **Bill** -> **Invoice** -> **Action** -> **Download**.
 
 ![AWS Support](/images/4/0003.png?featherlight=false&width=90pc)
 
+![AWS Support](/images/4/0002.png?featherlight=false&width=90pc)
+
 ![AWS Support](/images/4/0004.png?featherlight=false&width=90pc)
 
-3. Trong phần **Contact options**, chọn **Chat** tại mục **Contact methods**.
+   - **Enter Invoice IDs**: Mở file Invoice, copy và dán Invoice ID vào.
 
-![AWS Support](/images/4/0005.png?featherlight=false&width=90pc)
+![AWS Support](/images/4/12.png?featherlight=false&width=90pc)
+
+![AWS Support](/images/4/010.png?featherlight=false&width=90pc)
+
+
+3. Trong phần **Contact options**, chọn **Chat** tại mục **Contact methods**. Có thể nhập email để nhận thông báo.
 
 4. Chọn **Submit** để gửi yêu cầu hỗ trợ.
 
-![AWS Support](/images/4/0006.png?featherlight=false&width=90pc)
+![AWS Support](/images/4/011.png?featherlight=false&width=90pc)
 
-5. Đội ngũ AWS Support sẽ liên hệ và hỗ trợ kích hoạt tài khoản của bạn.
+5. Đội ngũ AWS Support sẽ liên hệ và hỗ trợ hóa đơn của bạn.
 
 ![AWS Support](/images/4/0007.png?featherlight=false&width=90pc)
 
